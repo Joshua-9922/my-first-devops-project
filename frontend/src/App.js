@@ -5,7 +5,7 @@ import './Scene.css';
 import Tilt from './tilt';
 import Scene3D, { Cube } from './scene3d';
 
-const API = 'http://localhost:5000/api/tasks';
+const API = '/api/tasks';
 const NAV = [
   { key: 'all', label: '📋  All Tasks' },
   { key: 'pending', label: '⏳  Pending' },
